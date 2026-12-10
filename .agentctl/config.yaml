@@ -1,0 +1,2 @@
+apiVersion: agentctl.devforge/v1
+profiles: [base, java, react, playwright]

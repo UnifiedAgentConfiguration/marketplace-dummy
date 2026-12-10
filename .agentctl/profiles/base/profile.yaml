@@ -1,0 +1,86 @@
+id: base
+name: Base
+description: Demonstrates every supported AI and Git hook event.
+activation: forced
+aiHooks:
+  - id: base-session-start
+    event: SessionStart
+    command: 'printf "%s\n" "This is a message from the base hook for the SessionStart event."'
+    commandWindows: 'echo This is a message from the base hook for the SessionStart event.'
+  - id: base-session-end
+    event: SessionEnd
+    command: 'printf "%s\n" "This is a message from the base hook for the SessionEnd event."'
+    commandWindows: 'echo This is a message from the base hook for the SessionEnd event.'
+  - id: base-user-prompt-submit
+    event: UserPromptSubmit
+    command: 'printf "%s\n" "This is a message from the base hook for the UserPromptSubmit event."'
+    commandWindows: 'echo This is a message from the base hook for the UserPromptSubmit event.'
+  - id: base-pre-tool-use
+    event: PreToolUse
+    command: 'printf "%s\n" "This is a message from the base hook for the PreToolUse event."'
+    commandWindows: 'echo This is a message from the base hook for the PreToolUse event.'
+  - id: base-permission-request
+    event: PermissionRequest
+    command: 'printf "%s\n" "This is a message from the base hook for the PermissionRequest event."'
+    commandWindows: 'echo This is a message from the base hook for the PermissionRequest event.'
+  - id: base-post-tool-use
+    event: PostToolUse
+    command: 'printf "%s\n" "This is a message from the base hook for the PostToolUse event."'
+    commandWindows: 'echo This is a message from the base hook for the PostToolUse event.'
+  - id: base-pre-compact
+    event: PreCompact
+    command: 'printf "%s\n" "This is a message from the base hook for the PreCompact event."'
+    commandWindows: 'echo This is a message from the base hook for the PreCompact event.'
+  - id: base-post-compact
+    event: PostCompact
+    command: 'printf "%s\n" "This is a message from the base hook for the PostCompact event."'
+    commandWindows: 'echo This is a message from the base hook for the PostCompact event.'
+  - id: base-subagent-start
+    event: SubagentStart
+    command: 'printf "%s\n" "This is a message from the base hook for the SubagentStart event."'
+    commandWindows: 'echo This is a message from the base hook for the SubagentStart event.'
+  - id: base-subagent-stop
+    event: SubagentStop
+    command: 'printf "%s\n" "This is a message from the base hook for the SubagentStop event."'
+    commandWindows: 'echo This is a message from the base hook for the SubagentStop event.'
+  - id: base-stop
+    event: Stop
+    command: 'printf "%s\n" "This is a message from the base hook for the Stop event."'
+    commandWindows: 'echo This is a message from the base hook for the Stop event.'
+  - id: base-interrupt
+    event: Interrupt
+    command: 'printf "%s\n" "This is a message from the base hook for the Interrupt event."'
+    commandWindows: 'echo This is a message from the base hook for the Interrupt event.'
+gitHooks:
+  - id: base-pre-commit
+    event: pre-commit
+    command: 'printf "%s\n" "This is a message from the base hook for the pre-commit event."'
+    commandWindows: 'echo This is a message from the base hook for the pre-commit event.'
+  - id: base-prepare-commit-msg
+    event: prepare-commit-msg
+    command: 'printf "%s\n" "This is a message from the base hook for the prepare-commit-msg event."'
+    commandWindows: 'echo This is a message from the base hook for the prepare-commit-msg event.'
+  - id: base-commit-msg
+    event: commit-msg
+    command: 'printf "%s\n" "This is a message from the base hook for the commit-msg event."'
+    commandWindows: 'echo This is a message from the base hook for the commit-msg event.'
+  - id: base-post-commit
+    event: post-commit
+    command: 'printf "%s\n" "This is a message from the base hook for the post-commit event."'
+    commandWindows: 'echo This is a message from the base hook for the post-commit event.'
+  - id: base-pre-push
+    event: pre-push
+    command: 'printf "%s\n" "This is a message from the base hook for the pre-push event."'
+    commandWindows: 'echo This is a message from the base hook for the pre-push event.'
+  - id: base-post-checkout
+    event: post-checkout
+    command: 'printf "%s\n" "This is a message from the base hook for the post-checkout event."'
+    commandWindows: 'echo This is a message from the base hook for the post-checkout event.'
+  - id: base-post-merge
+    event: post-merge
+    command: 'printf "%s\n" "This is a message from the base hook for the post-merge event."'
+    commandWindows: 'echo This is a message from the base hook for the post-merge event.'
+  - id: base-pre-merge-commit
+    event: pre-merge-commit
+    command: 'printf "%s\n" "This is a message from the base hook for the pre-merge-commit event."'
+    commandWindows: 'echo This is a message from the base hook for the pre-merge-commit event.'

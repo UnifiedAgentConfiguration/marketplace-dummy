@@ -1,0 +1,9 @@
+id: react
+name: React
+description: Package script lint and unit test guidance for a React app.
+activation: optional
+aiHooks:
+  - id: react-session-start
+    event: SessionStart
+    command: 'printf "%s\n" "This is a message from the react hook for the SessionStart event."'
+    commandWindows: 'echo This is a message from the react hook for the SessionStart event.'

@@ -1,0 +1,9 @@
+id: java
+name: Java
+description: Maven lint and unit test guidance for a Java module.
+activation: optional
+aiHooks:
+  - id: java-session-start
+    event: SessionStart
+    command: 'printf "%s\n" "This is a message from the java hook for the SessionStart event."'
+    commandWindows: 'echo This is a message from the java hook for the SessionStart event.'

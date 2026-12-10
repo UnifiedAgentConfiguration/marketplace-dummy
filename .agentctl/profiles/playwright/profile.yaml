@@ -1,0 +1,9 @@
+id: playwright
+name: Playwright
+description: Browser test guidance for a Playwright suite.
+activation: optional
+aiHooks:
+  - id: playwright-session-start
+    event: SessionStart
+    command: 'printf "%s\n" "This is a message from the playwright hook for the SessionStart event."'
+    commandWindows: 'echo This is a message from the playwright hook for the SessionStart event.'
