@@ -1,6 +1,8 @@
-# DevForge example Marketplace
+# Unified Agent Configuration example Marketplace
 
-This repository demonstrates AgentCtl Marketplace profiles. Its `.agentctl/config.yaml` declares four profiles:
+**Version:** 1.0.0
+
+This repository demonstrates AgentCtl conformance profiles and agent defaults. Its `.agentctl/config.yaml` declares four profiles:
 
 | Profile | Activation | Content |
 | --- | --- | --- |
@@ -11,6 +13,8 @@ This repository demonstrates AgentCtl Marketplace profiles. Its `.agentctl/confi
 
 The base hooks print `This is a message from the base hook for the <eventname> event.` They do not run checks or block commands. Their frequent output is intentional for testing. Each technology profile also has an `AGENTS.md` snippet that AgentCtl merges into the managed instructions at the selected scope. The sample commands in those snippets should be adjusted to the target project's actual build files and scripts.
 
+The Marketplace also supplies `.agentctl/agents/codex/config.toml` and `.agentctl/agents/claude-code/settings.json`. AgentCtl merges these defaults into the corresponding managed agent homes during setup and update.
+
 ## Use in a local private project
 
 Add this entry to `marketplaces` in the private project's `project.yaml`:
@@ -18,7 +22,7 @@ Add this entry to `marketplaces` in the private project's `project.yaml`:
 ```yaml
 marketplaces:
   - type: local
-    source: ../devforge-marketplace
+    source: ../marketplace-dummy
     agentctl: true
     plugins: false
 ```
@@ -29,4 +33,4 @@ Run `agentctl setup` once to select optional profiles and confirm their hooks. F
 
 AI hooks from an optional path profile run only in that path. Git hooks are repository-wide, so optional path profiles here contain only AI hooks. AgentCtl writes the selected profile snippets into the managed `AGENTS.md` files in the public checkout. Native agents may ask the user to trust project hooks before executing them.
 
-To use this Marketplace through GitHub later, publish the repository and replace the local entry with `type: github` and `source: <owner>/devforge-marketplace` while keeping `agentctl: true` and `plugins: false`.
+To use this Marketplace through GitHub, replace the local entry with `type: github` and `source: UnifiedAgentConfiguration/marketplace-dummy` while keeping `agentctl: true` and `plugins: false`.
